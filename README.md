@@ -96,6 +96,7 @@ https://github.com/kudumulalatha/Full-stack-web-development-Task-1
 **LinkedIn**
 
 https://www.linkedin.com/feed/update/urn:li:ugcPost:7486355775985086464/
+
 ---
 
 ## 👩‍💻 Author
@@ -105,6 +106,7 @@ https://www.linkedin.com/feed/update/urn:li:ugcPost:7486355775985086464/
 GitHub: https: https://github.com/kudumulalatha 
 
 LinkedIn: https://www.linkedin.com/in/latha-kudumula-96a279352/
+
 ---
 
 ## 📜 License
